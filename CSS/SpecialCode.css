@@ -1,0 +1,1044 @@
+
+/* ========================================
+   特別記事ページ専用CSS
+   ======================================== */
+
+/* 基本設定 */
+.special-article-page {
+    font-family: "Zen Maru Gothic", sans-serif;
+    max-width: 100%;
+    overflow-x: hidden;
+    zoom: 0.75;
+}
+
+.special-article-page *,
+.special-article-page *::before,
+.special-article-page *::after {
+    box-sizing: border-box;
+}
+
+/* ========================================
+   ページ全体
+======================================== */
+
+.special-article-page .special-main {
+    display: block;
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    min-width: 0;
+    margin: 0 auto;
+    padding: 20px 0 50px;
+}
+
+/* パンくずリスト */
+.special-breadcrumb {
+    margin: 15px 0 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #60405d;
+}
+
+.special-breadcrumb a {
+    color: #d94d9c;
+    text-decoration: none;
+}
+
+.special-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   ① メイン画像・冒頭紹介
+======================================== */
+
+.special-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 15px;
+    background: linear-gradient(135deg, #fffafd, #fff0f7);
+    border: 3px solid #f5c96d;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(180, 90, 140, 0.15);
+}
+
+.special-hero-image {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+
+.special-hero-image img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 320px;
+    object-fit: contain;
+    background: #fffafd;
+    border-radius: 16px;
+}
+
+/* リボン */
+.special-ribbon {
+    position: absolute;
+    top: 20px;
+    left: -5px;
+    padding: 10px 22px;
+    background: #ed4d9d;
+    color: #fff;
+    font-size: 19px;
+    font-weight: 900;
+    border: 3px solid #ffd878;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: rotate(-5deg);
+}
+
+/* メイン画像の横にある紹介文 */
+.special-hero > .special-section {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 25px;
+    background: #fffafd;
+    border: 2px solid #f6c4df;
+    border-radius: 18px;
+}
+
+.special-hero > .special-section .special-section-heading {
+    display: block;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f5c6dc;
+}
+
+.special-hero > .special-section .special-section-heading h2 {
+    margin: 0;
+    color: #b83d7c;
+    font-size: 24px;
+    line-height: 1.7;
+}
+
+.special-hero > .special-section p {
+    margin: 0;
+    color: #493b4c;
+    font-size: 17px;
+    line-height: 2.1;
+}
+
+/* ========================================
+   ② 記事本文全体
+======================================== */
+
+.special-article-content {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    margin-top: 25px;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+/* ========================================
+   先生の紹介
+======================================== */
+
+.special-introduction {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    min-width: 0;
+    padding: 25px;
+    background: #fffafd;
+    border: 2px solid #f3bfd9;
+    border-radius: 22px;
+    box-shadow: 0 5px 15px rgba(210, 120, 170, 0.12);
+}
+
+.special-intro-text {
+    min-width: 0;
+}
+
+.special-intro-text h2 {
+    display: inline-block;
+    margin: 0 0 15px;
+    padding: 9px 22px;
+    background: #ffe0ef;
+    border-radius: 30px;
+    color: #b83d7c;
+    font-size: 23px;
+}
+
+.special-intro-text p {
+    margin: 0;
+    color: #493b4c;
+    font-size: 17px;
+    line-height: 2;
+    text-align: left; 
+}
+
+/* ちびイラスト */
+.special-chibi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    padding: 12px;
+    background: #fff4f9;
+    border: 1px solid #f7d4e5;
+    border-radius: 18px;
+}
+
+.special-chibi img {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: 220px;
+    object-fit: contain;
+}
+
+/* ========================================
+   C109の記事本文
+======================================== */
+
+.special-article-content > .special-section {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    margin-top: 25px;
+    padding: 25px 30px;
+    background: #fffafd;
+    border: 2px solid #f3bfd9;
+    border-radius: 22px;
+    box-shadow: 0 5px 15px rgba(210, 120, 170, 0.12);
+}
+
+/* 見出し */
+.special-article-content > .special-section .special-section-heading {
+    display: block;
+    margin-bottom: 18px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f5c6dc;
+}
+
+.special-article-content > .special-section .special-section-heading h2 {
+    display: inline-block;
+    margin: 0;
+    padding: 8px 18px;
+    background: #ffe0ef;
+    border-radius: 20px;
+    color: #b83d7c;
+    font-size: 23px;
+    line-height: 1.7;
+}
+
+/* 本文 */
+.special-article-content > .special-section p {
+    margin: 0;
+    color: #493b4c;
+    font-size: 17px;
+    line-height: 2.2;
+}
+
+/* ========================================
+   ④ 記事の締め
+======================================== */
+
+.special-ending {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    margin-top: 25px;
+    padding: 30px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #fffafd, #fff0f7);
+    border: 2px solid #f3bfd9;
+    border-radius: 22px;
+    box-shadow: 0 5px 15px rgba(210, 120, 170, 0.12);
+}
+
+.special-ending h2 {
+    margin: 10px 0;
+    color: #d94d9c;
+    font-size: 25px;
+}
+
+.special-ending p {
+    margin: 10px 0;
+    color: #493b4c;
+    font-size: 17px;
+    line-height: 2;
+}
+
+.special-ending-decoration {
+    margin: 10px;
+    color: #ed76b1;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* ========================================
+   Topに戻るボタン
+======================================== */
+
+.special-back-area {
+    display: block;
+    width: 100%;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.special-back-button {
+    display: inline-block;
+    padding: 13px 40px;
+    background: #f8a8cf;
+    color: rgb(255, 60, 141);
+    border: 2px solid #f4c2dc;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 3px 8px rgba(210, 120, 170, 0.18);
+    transition: 0.2s;
+}
+
+.special-back-button:hover {
+    transform: translateY(-3px);
+    background: #ffd1e8;
+}
+
+/* 共通の戻るボタンは非表示 */
+.special-article-page .back-button {
+    display: none;
+}
+
+/* 共通ヘッダー */
+.special-article-page .common-header {
+    background-image: url("../JPG/特別記事みやはらゆう.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* ========================================
+   猫の足跡
+======================================== */
+
+.special-article-page .cat-footprints {
+    opacity: 0.5;
+}
+
+/* ========================================
+   タブレット
+======================================== */
+
+@media (max-width: 900px) {
+
+    .special-article-page .special-main {
+        width: calc(100% - 30px);
+    }
+
+    .special-hero {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .special-hero-image img {
+        height: auto;
+        max-height: 450px;
+    }
+
+    .special-introduction {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .special-chibi img {
+        height: 200px;
+    }
+}
+
+/* ========================================
+   スマートフォン
+======================================== */
+
+@media (max-width: 600px) {
+
+    .special-article-page .special-main {
+        width: calc(100% - 20px);
+        padding: 10px 0 30px;
+    }
+
+    .special-breadcrumb {
+        margin: 10px 0 15px;
+        font-size: 13px;
+    }
+
+    .special-hero {
+        gap: 10px;
+        padding: 8px;
+        border-width: 2px;
+        border-radius: 18px;
+    }
+
+    .special-hero-image img {
+        height: auto;
+        max-height: 350px;
+        border-radius: 12px;
+    }
+
+    .special-ribbon {
+        top: 10px;
+        padding: 7px 13px;
+        font-size: 13px;
+    }
+
+    .special-hero > .special-section {
+        padding: 15px;
+    }
+
+    .special-hero > .special-section .special-section-heading h2 {
+        font-size: 19px;
+    }
+
+    .special-hero > .special-section p {
+        font-size: 15px;
+    }
+
+    .special-introduction {
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .special-intro-text h2 {
+        padding: 8px 15px;
+        font-size: 19px;
+    }
+
+    .special-intro-text p {
+        font-size: 15px;
+    }
+
+    .special-chibi img {
+        height: 200px;
+    }
+
+    .special-article-content > .special-section {
+        margin-top: 20px;
+        padding: 15px;
+    }
+
+    .special-article-content > .special-section
+    .special-section-heading h2 {
+        font-size: 19px;
+    }
+
+    .special-article-content > .special-section p {
+        font-size: 15px;
+        line-height: 2;
+    }
+
+    .special-ending {
+        padding: 22px 12px;
+    }
+
+    .special-ending h2 {
+        font-size: 20px;
+    }
+
+    .special-ending p {
+        font-size: 15px;
+    }
+
+    .special-back-button {
+        padding: 12px 30px;
+        font-size: 16px;
+    }
+}
+
+/* =====================================
+   特別記事：記事パーツの配置崩れ修正
+===================================== */
+
+/* 記事全体を通常の縦並びに戻す */
+.special-article-page .special-article-content {
+    display: block !important;
+    position: static !important;
+    float: none !important;
+    clear: both !important;
+    height: auto !important;
+    overflow: visible !important;
+}
+
+/* 先生の紹介・記事本文・締めを順番に配置 */
+.special-article-page .special-introduction,
+.special-article-page .special-article-content > .special-section,
+.special-article-page .special-ending {
+    position: relative !important;
+    float: none !important;
+    clear: both !important;
+    transform: none !important;
+    height: auto !important;
+}
+
+/* 記事の見出しと文章を通常配置に戻す */
+.special-article-page .special-article-content .special-section-heading,
+.special-article-page .special-article-content .special-section-heading h2,
+.special-article-page .special-article-content .special-section p {
+    position: static !important;
+    float: none !important;
+    transform: none !important;
+}
+
+/* 各記事パーツの間隔 */
+.special-article-page .special-introduction {
+    margin-bottom: 25px;
+}
+
+.special-article-page .special-article-content > .special-section {
+    margin-top: 25px;
+}
+
+.special-article-page .special-ending {
+    margin-top: 25px;
+}
+
+/* =====================================
+   C109記事本文・装飾デザイン追加
+===================================== */
+
+/* 記事カード全体 */
+.special-article-page .special-article-content > .special-section {
+    position: relative !important;
+    padding-top: 65px !important;
+    padding-bottom: 55px !important;
+
+    background:
+        linear-gradient(135deg, #fffafd, #fff0f7);
+
+    border: 2px solid #f3bfd9;
+    border-radius: 24px;
+
+    box-shadow:
+        0 5px 16px rgba(210, 120, 170, 0.13);
+
+    overflow: hidden;
+}
+
+/* カード上部のラベル */
+.special-article-page .special-article-content > .special-section::before {
+    content: "✦  C109  SPECIAL NEWS  ✦";
+
+    position: absolute;
+    top: 17px;
+    left: 25px;
+
+    display: inline-block;
+    padding: 7px 20px;
+
+    background: #ed76b1;
+    color: #fff;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* 見出し部分 */
+.special-article-page .special-article-content > .special-section
+.special-section-heading {
+    margin-bottom: 25px;
+    padding-bottom: 18px;
+
+    border-bottom: 2px dashed #edb1cf;
+}
+
+/* 見出し文字 */
+.special-article-page .special-article-content > .special-section
+.special-section-heading h2 {
+    display: inline-block;
+
+    padding: 12px 22px;
+
+    background: #ffe1ef;
+    border: 1px solid #f5c0d9;
+    border-radius: 16px;
+
+    color: #ad3978;
+
+    font-size: 23px;
+    line-height: 1.7;
+}
+
+/* 本文エリア */
+.special-article-page .special-article-content > .special-section p {
+    margin: 0;
+
+    padding: 22px 25px;
+
+    background: rgba(255, 255, 255, 0.9);
+
+    border-left: 5px solid #f3a6ca;
+    border-radius: 12px;
+
+    color: #493b4c;
+    font-size: 18px;
+    line-height: 2.3;
+
+    box-shadow: 0 2px 8px rgba(210, 120, 170, 0.07);
+}
+
+/* カード下部の控えめな装飾 */
+.special-article-page .special-article-content > .special-section::after {
+    content: "♡  ✧  🎀  ✧  ♡";
+
+    position: absolute;
+    right: 22px;
+    bottom: 12px;
+
+    color: #e9a4c5;
+    font-size: 17px;
+    letter-spacing: 3px;
+
+    pointer-events: none;
+}
+
+/* スマートフォン */
+@media (max-width: 600px) {
+
+    .special-article-page .special-article-content > .special-section {
+        padding-top: 58px !important;
+        padding-bottom: 50px !important;
+    }
+
+    .special-article-page .special-article-content > .special-section::before {
+        left: 15px;
+        font-size: 11px;
+        padding: 6px 13px;
+    }
+
+    .special-article-page .special-article-content > .special-section
+    .special-section-heading h2 {
+        font-size: 19px;
+        padding: 9px 13px;
+    }
+
+    .special-article-page .special-article-content > .special-section p {
+        padding: 16px;
+        font-size: 15px;
+        line-height: 2.1;
+    }
+
+}
+
+/* =====================================
+   特別記事ページ・装飾追加 
+===================================== */
+
+/* ① 先生の紹介カード */
+.special-article-page .special-introduction {
+    position: relative;
+    padding: 30px !important;
+    background:
+        radial-gradient(circle at 95% 8%, #ffe0ef 0, transparent 100px),
+        linear-gradient(135deg, #fffafd, #fff1f8);
+    border: 2px solid #f1b9d5;
+    border-radius: 24px;
+    box-shadow: 0 6px 18px rgba(210, 120, 170, 0.14);
+}
+
+/* 紹介カード上部のラベル */
+.special-article-page .special-introduction::before {
+    content: "♡  SPECIAL PROFILE  ♡";
+    display: inline-block;
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin-bottom: 5px;
+    padding: 7px 18px;
+    background: #ed76b1;
+    color: white;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* 紹介タイトル */
+.special-article-page .special-intro-text h2 {
+    position: relative;
+    padding: 11px 24px !important;
+    background: linear-gradient(90deg, #ffe0ef, #fff0f7);
+    border: 1px solid #f3bfd9;
+    box-shadow: 0 3px 7px rgba(210, 120, 170, 0.1);
+}
+
+/* タイトルの小さな飾り */
+.special-article-page .special-intro-text h2::after {
+    content: "✧";
+    margin-left: 12px;
+    color: #e69ac0;
+}
+
+/* 紹介文 */
+.special-article-page .special-intro-text p {
+    color: #493b4c;
+    line-height: 2.2;
+}
+
+/* ② 先生のイラストのフレーム */
+.special-article-page .special-chibi {
+    position: relative;
+
+    width: 60%;              /* 背景の横幅 */
+    max-width: 350px;        /* 最大横幅 */
+    justify-self: center;    /* 中央に配置 */
+
+    padding: 15px !important;
+    background: #fffafd;
+    border: 2px solid #f3bfd9 !important;
+    border-radius: 22px !important;
+    box-shadow: inset 0 0 0 5px #fff0f7;
+}
+
+/* イラストの角に飾り */
+.special-article-page .special-chibi::before {
+    content: "✦";
+    position: absolute;
+    top: 8px;
+    right: 13px;
+    color: #e69ac0;
+    font-size: 23px;
+    z-index: 2;
+}
+
+/* イラスト */
+.special-article-page .special-chibi img {
+    display: block;
+    border-radius: 14px;
+}
+
+/* ③ C109記事カードの角飾り */
+.special-article-page .special-article-content > .special-section {
+    background:
+        radial-gradient(circle at 100% 0%, #ffe6f1 0, transparent 130px),
+        linear-gradient(135deg, #fffafd, #fff5fa);
+}
+
+/* 記事見出しを少し華やかに */
+.special-article-page .special-article-content > .special-section
+.special-section-heading h2 {
+    box-shadow: 0 3px 8px rgba(210, 120, 170, 0.1);
+}
+
+/* ④ メイン画像のフレーム */
+.special-article-page .special-hero-image {
+    padding: 8px;
+    background: #fffafd;
+    border: 2px solid #f3bfd9;
+    border-radius: 22px;
+    box-shadow: 0 4px 12px rgba(210, 120, 170, 0.12);
+}
+
+/* ⑤ カードの hover 効果 */
+@media (hover: hover) {
+    .special-article-page .special-introduction,
+    .special-article-page .special-article-content > .special-section {
+        transition: box-shadow 0.25s ease,
+                    border-color 0.25s ease;
+    }
+
+    .special-article-page .special-introduction:hover,
+    .special-article-page .special-article-content > .special-section:hover {
+        border-color: #e99bc1;
+        box-shadow: 0 8px 22px rgba(210, 120, 170, 0.2);
+    }
+}
+
+/* スマートフォン */
+@media (max-width: 600px) {
+    .special-article-page .special-introduction {
+        padding: 18px !important;
+    }
+
+    .special-article-page .special-introduction::before {
+        font-size: 10px;
+        padding: 6px 13px;
+    }
+
+    .special-article-page .special-chibi {
+        padding: 10px !important;
+    }
+
+    .special-article-page .special-hero-image {
+        padding: 5px;
+    }
+}
+
+
+/* 本文カードの背景に淡い装飾 */
+.special-article-page .special-article-content > .special-section {
+    background-image:
+        radial-gradient(
+            circle,
+            rgba(237, 160, 195, 0.20) 2px,
+            transparent 3px
+        ),
+        linear-gradient(
+            135deg,
+            #fffafd,
+            #fff5fa
+        );
+
+    background-size:
+        24px 24px,
+        100% 100%;
+
+    background-position:
+        right 18px bottom 18px,
+        center;
+}
+
+/* 本文の文字を読みやすく整える */
+.special-article-page .special-article-content > .special-section p {
+    position: relative;
+    line-height: 2.15;
+    letter-spacing: 0.04em;
+}
+
+/* 本文の段落間に余裕を持たせる */
+.special-article-page .special-article-content > .special-section p + p {
+    margin-top: 18px;
+}
+
+/* 見出しの下に飾り線 */
+.special-article-page .special-section-heading {
+    position: relative;
+}
+
+.special-article-page .special-section-heading::after {
+    content: "✦  ♡  ✦";
+    display: block;
+    margin-top: 12px;
+    color: #e9a2c5;
+    font-size: 15px;
+    letter-spacing: 8px;
+    text-align: center;
+}
+
+/* 最後のメッセージ部分 */
+.special-article-page .special-ending {
+    position: relative;
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            #ffe2ef 0,
+            transparent 90px
+        ),
+        linear-gradient(135deg, #fffafd, #fff0f7);
+
+    border: 2px solid #f2c3da;
+    border-radius: 24px;
+    box-shadow: 0 5px 16px rgba(210, 120, 170, 0.13);
+    padding: 30px !important;
+}
+
+/* 最後の文章を白いパネルで囲む */
+.special-article-page .special-ending p {
+    padding: 16px 20px;
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 15px;
+    line-height: 2.1;
+}
+
+/* TOPへ戻るボタン */
+.special-article-page .special-back-button {
+    border: 2px solid #f0b5d2;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #fffafd, #ffe5f1);
+    box-shadow: 0 4px 10px rgba(210, 120, 170, 0.15);
+    transition: 0.25s ease;
+}
+
+@media (hover: hover) {
+    .special-article-page .special-back-button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 7px 15px rgba(210, 120, 170, 0.22);
+    }
+}
+
+/* スマートフォン */
+@media (max-width: 600px) {
+    .special-article-page .special-ending {
+        padding: 18px !important;
+    }
+
+    .special-article-page .special-ending p {
+        padding: 13px;
+    }
+
+    .special-article-page .special-section-heading::after {
+        font-size: 12px;
+        letter-spacing: 5px;
+    }
+}
+
+/* =====================================
+   C109記事：左画像・右本文レイアウト
+===================================== */
+
+.special-article-page .special-article-content > .special-section {
+
+    display: grid !important;
+
+    grid-template-columns: minmax(180px, 0.8fr) minmax(0, 1.7fr);
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 55px 25px 40px !important;
+
+}
+
+
+/* 左側の画像エリア */
+.special-article-page .special-section-photo {
+
+    padding: 10px;
+
+    background: #fffafd;
+
+    border: 2px solid #f1bfd7;
+
+    border-radius: 18px;
+
+    box-shadow: 0 4px 12px rgba(210, 120, 170, 0.15);
+
+    text-align: center;
+
+}
+
+
+/* 画像本体 */
+.special-article-page .special-section-photo img {
+
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    max-height: 360px;
+
+    object-fit: contain;
+
+    border-radius: 12px;
+
+}
+
+
+/* 画像下のキャプション */
+.special-article-page .special-photo-caption {
+
+    display: block;
+
+    margin-top: 10px;
+
+    color: #d879a9;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+/* 右側の文章エリア */
+.special-article-page .special-section-text {
+
+    min-width: 0;
+
+    padding: 10px 8px;
+
+}
+
+
+/* 見出し */
+.special-article-page .special-section-text .special-section-heading {
+
+    margin-bottom: 20px;
+
+    text-align: center;
+
+}
+
+
+/* 本文 */
+.special-article-page .special-section-text p {
+
+    margin: 12px 0;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+
+    box-shadow: none;
+
+    line-height: 2.1;
+
+    text-align: left;
+
+}
+
+
+/* スマートフォン */
+@media (max-width: 600px) {
+
+    .special-article-page .special-article-content > .special-section {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+        padding: 55px 18px 30px !important;
+
+    }
+
+    .special-article-page .special-section-photo {
+
+        width: min(100%, 300px);
+
+        margin: 0 auto;
+
+    }
+
+    .special-article-page .special-section-photo img {
+
+        max-height: 320px;
+
+    }
+
+    .special-article-page .special-section-text {
+
+        padding: 5px;
+
+    }
+
+    .special-article-page .special-section-text p {
+
+        line-height: 2;
+
+    }
+
+}
